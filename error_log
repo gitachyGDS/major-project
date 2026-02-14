@@ -1,0 +1,410 @@
+[07-Aug-2025 23:54:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[07-Aug-2025 23:54:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[07-Aug-2025 23:54:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:03:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:03:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:03:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:03:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:03:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:03:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:03:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:03:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:03:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 00:04:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[08-Aug-2025 02:06:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[09-Aug-2025 07:03:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[10-Aug-2025 13:57:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[10-Aug-2025 13:57:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gyanpile/2079/ritu/search_bar.php:8
+Stack trace:
+#0 /home/gyanpile/2079/ritu/search_bar.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gyanpile/2079/ritu/search_bar.php on line 8
+[10-Aug-2025 14:09:11 UTC] PHP Warning:  Undefined variable $conn in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:09:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/gyanpile/2079/ritu/profile.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:09:17 UTC] PHP Warning:  Undefined variable $conn in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:09:17 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/gyanpile/2079/ritu/profile.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:09:29 UTC] PHP Warning:  Undefined variable $conn in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:09:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/gyanpile/2079/ritu/profile.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:11:36 UTC] Mailer Error for subscriber pravabhandari367@gmail.com: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server
+[10-Aug-2025 14:12:05 UTC] PHP Warning:  Undefined variable $conn in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:12:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/gyanpile/2079/ritu/profile.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:12:07 UTC] PHP Warning:  Undefined variable $conn in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:12:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/gyanpile/2079/ritu/profile.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:12:07 UTC] PHP Warning:  Undefined variable $conn in /home/gyanpile/2079/ritu/profile.php on line 78
+[10-Aug-2025 14:12:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/gyanpile/2079/ritu/profile.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/gyanpile/2079/ritu/profile.php on line 78
+[2025-08-28 09:22:55] Received Order Details:
+[2025-08-28 09:22:55] Name: 
+[2025-08-28 09:22:55] Phone: 
+[2025-08-28 09:22:55] Address: 
+[2025-08-28 09:22:55] Payment Method: 
+[2025-08-28 09:22:55] Order Date: 2025-08-28
+[2025-08-28 09:22:55] Total Price: 0
+[2025-08-28 09:22:55] Email: 
+[2025-08-28 09:22:55] Order Code: B843
+[2025-08-28 09:22:55] Items: Array
+(
+)
+
+[2025-08-28 09:22:55] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:22:55] Received Order Details:
+[2025-08-28 09:22:55] Name: 
+[2025-08-28 09:22:55] Phone: 
+[2025-08-28 09:22:55] Address: 
+[2025-08-28 09:22:55] Payment Method: 
+[2025-08-28 09:22:55] Order Date: 2025-08-28
+[2025-08-28 09:22:55] Total Price: 0
+[2025-08-28 09:22:55] Email: 
+[2025-08-28 09:22:55] Order Code: 00D1
+[2025-08-28 09:22:55] Items: Array
+(
+)
+
+[2025-08-28 09:22:55] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:22:56] Received Order Details:
+[2025-08-28 09:22:56] Name: 
+[2025-08-28 09:22:56] Phone: 
+[2025-08-28 09:22:56] Address: 
+[2025-08-28 09:22:56] Payment Method: 
+[2025-08-28 09:22:56] Order Date: 2025-08-28
+[2025-08-28 09:22:56] Total Price: 0
+[2025-08-28 09:22:56] Email: 
+[2025-08-28 09:22:56] Order Code: 33F1
+[2025-08-28 09:22:56] Items: Array
+(
+)
+
+[2025-08-28 09:22:56] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:22:56] Received Order Details:
+[2025-08-28 09:22:56] Name: 
+[2025-08-28 09:22:56] Phone: 
+[2025-08-28 09:22:56] Address: 
+[2025-08-28 09:22:56] Payment Method: 
+[2025-08-28 09:22:56] Order Date: 2025-08-28
+[2025-08-28 09:22:56] Total Price: 0
+[2025-08-28 09:22:56] Email: 
+[2025-08-28 09:22:56] Order Code: 5985
+[2025-08-28 09:22:56] Items: Array
+(
+)
+
+[2025-08-28 09:22:56] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:22:56] Received Order Details:
+[2025-08-28 09:22:56] Name: 
+[2025-08-28 09:22:56] Phone: 
+[2025-08-28 09:22:56] Address: 
+[2025-08-28 09:22:56] Payment Method: 
+[2025-08-28 09:22:56] Order Date: 2025-08-28
+[2025-08-28 09:22:56] Total Price: 0
+[2025-08-28 09:22:56] Email: 
+[2025-08-28 09:22:56] Order Code: DA4C
+[2025-08-28 09:22:56] Items: Array
+(
+)
+
+[2025-08-28 09:22:56] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:22:56] Received Order Details:
+[2025-08-28 09:22:56] Name: 
+[2025-08-28 09:22:56] Phone: 
+[2025-08-28 09:22:56] Address: 
+[2025-08-28 09:22:56] Payment Method: 
+[2025-08-28 09:22:56] Order Date: 2025-08-28
+[2025-08-28 09:22:56] Total Price: 0
+[2025-08-28 09:22:56] Email: 
+[2025-08-28 09:22:56] Order Code: 2771
+[2025-08-28 09:22:56] Items: Array
+(
+)
+
+[2025-08-28 09:22:56] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:22:56] Received Order Details:
+[2025-08-28 09:22:56] Name: 
+[2025-08-28 09:22:56] Phone: 
+[2025-08-28 09:22:56] Address: 
+[2025-08-28 09:22:56] Payment Method: 
+[2025-08-28 09:22:56] Order Date: 2025-08-28
+[2025-08-28 09:22:56] Total Price: 0
+[2025-08-28 09:22:56] Email: 
+[2025-08-28 09:22:56] Order Code: 9010
+[2025-08-28 09:22:56] Items: Array
+(
+)
+
+[2025-08-28 09:22:56] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:22:56] Received Order Details:
+[2025-08-28 09:22:56] Name: 
+[2025-08-28 09:22:56] Phone: 
+[2025-08-28 09:22:56] Address: 
+[2025-08-28 09:22:56] Payment Method: 
+[2025-08-28 09:22:56] Order Date: 2025-08-28
+[2025-08-28 09:22:56] Total Price: 0
+[2025-08-28 09:22:56] Email: 
+[2025-08-28 09:22:56] Order Code: C6A7
+[2025-08-28 09:22:56] Items: Array
+(
+)
+
+[2025-08-28 09:22:56] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:22:56] Received Order Details:
+[2025-08-28 09:22:56] Name: 
+[2025-08-28 09:22:56] Phone: 
+[2025-08-28 09:22:56] Address: 
+[2025-08-28 09:22:57] Payment Method: 
+[2025-08-28 09:22:57] Order Date: 2025-08-28
+[2025-08-28 09:22:57] Total Price: 0
+[2025-08-28 09:22:57] Email: 
+[2025-08-28 09:22:57] Order Code: 3E92
+[2025-08-28 09:22:57] Items: Array
+(
+)
+
+[2025-08-28 09:22:57] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:23:16] Received Order Details:
+[2025-08-28 09:23:16] Name: 
+[2025-08-28 09:23:16] Phone: 
+[2025-08-28 09:23:16] Address: 
+[2025-08-28 09:23:16] Payment Method: 
+[2025-08-28 09:23:16] Order Date: 2025-08-28
+[2025-08-28 09:23:16] Total Price: 0
+[2025-08-28 09:23:16] Email: 
+[2025-08-28 09:23:16] Order Code: 55B0
+[2025-08-28 09:23:16] Items: Array
+(
+)
+
+[2025-08-28 09:23:16] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:08] Received Order Details:
+[2025-08-28 09:24:08] Name: 
+[2025-08-28 09:24:08] Phone: 
+[2025-08-28 09:24:08] Address: 
+[2025-08-28 09:24:08] Payment Method: 
+[2025-08-28 09:24:08] Order Date: 2025-08-28
+[2025-08-28 09:24:08] Total Price: 0
+[2025-08-28 09:24:08] Email: 
+[2025-08-28 09:24:08] Order Code: 70EE
+[2025-08-28 09:24:08] Items: Array
+(
+)
+
+[2025-08-28 09:24:08] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:08] Received Order Details:
+[2025-08-28 09:24:08] Name: 
+[2025-08-28 09:24:08] Phone: 
+[2025-08-28 09:24:08] Address: 
+[2025-08-28 09:24:08] Payment Method: 
+[2025-08-28 09:24:08] Order Date: 2025-08-28
+[2025-08-28 09:24:08] Total Price: 0
+[2025-08-28 09:24:08] Email: 
+[2025-08-28 09:24:08] Order Code: 9354
+[2025-08-28 09:24:08] Items: Array
+(
+)
+
+[2025-08-28 09:24:08] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:08] Received Order Details:
+[2025-08-28 09:24:08] Name: 
+[2025-08-28 09:24:08] Phone: 
+[2025-08-28 09:24:08] Address: 
+[2025-08-28 09:24:08] Payment Method: 
+[2025-08-28 09:24:08] Order Date: 2025-08-28
+[2025-08-28 09:24:08] Total Price: 0
+[2025-08-28 09:24:08] Email: 
+[2025-08-28 09:24:08] Order Code: F99E
+[2025-08-28 09:24:08] Items: Array
+(
+)
+
+[2025-08-28 09:24:08] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:09] Received Order Details:
+[2025-08-28 09:24:09] Name: 
+[2025-08-28 09:24:09] Phone: 
+[2025-08-28 09:24:09] Address: 
+[2025-08-28 09:24:09] Payment Method: 
+[2025-08-28 09:24:09] Order Date: 2025-08-28
+[2025-08-28 09:24:09] Total Price: 0
+[2025-08-28 09:24:09] Email: 
+[2025-08-28 09:24:09] Order Code: ED3D
+[2025-08-28 09:24:09] Items: Array
+(
+)
+
+[2025-08-28 09:24:09] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:09] Received Order Details:
+[2025-08-28 09:24:09] Name: 
+[2025-08-28 09:24:09] Phone: 
+[2025-08-28 09:24:09] Address: 
+[2025-08-28 09:24:09] Payment Method: 
+[2025-08-28 09:24:09] Order Date: 2025-08-28
+[2025-08-28 09:24:09] Total Price: 0
+[2025-08-28 09:24:09] Email: 
+[2025-08-28 09:24:09] Order Code: 519D
+[2025-08-28 09:24:09] Items: Array
+(
+)
+
+[2025-08-28 09:24:09] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:09] Received Order Details:
+[2025-08-28 09:24:09] Name: 
+[2025-08-28 09:24:09] Phone: 
+[2025-08-28 09:24:09] Address: 
+[2025-08-28 09:24:09] Payment Method: 
+[2025-08-28 09:24:09] Order Date: 2025-08-28
+[2025-08-28 09:24:09] Total Price: 0
+[2025-08-28 09:24:09] Email: 
+[2025-08-28 09:24:09] Order Code: B584
+[2025-08-28 09:24:09] Items: Array
+(
+)
+
+[2025-08-28 09:24:09] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:09] Received Order Details:
+[2025-08-28 09:24:09] Name: 
+[2025-08-28 09:24:09] Phone: 
+[2025-08-28 09:24:09] Address: 
+[2025-08-28 09:24:09] Payment Method: 
+[2025-08-28 09:24:09] Order Date: 2025-08-28
+[2025-08-28 09:24:09] Total Price: 0
+[2025-08-28 09:24:09] Email: 
+[2025-08-28 09:24:09] Order Code: 1BB8
+[2025-08-28 09:24:09] Items: Array
+(
+)
+
+[2025-08-28 09:24:09] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:09] Received Order Details:
+[2025-08-28 09:24:09] Name: 
+[2025-08-28 09:24:09] Phone: 
+[2025-08-28 09:24:09] Address: 
+[2025-08-28 09:24:09] Payment Method: 
+[2025-08-28 09:24:09] Order Date: 2025-08-28
+[2025-08-28 09:24:09] Total Price: 0
+[2025-08-28 09:24:09] Email: 
+[2025-08-28 09:24:09] Order Code: 89AC
+[2025-08-28 09:24:09] Items: Array
+(
+)
+
+[2025-08-28 09:24:09] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:09] Received Order Details:
+[2025-08-28 09:24:09] Name: 
+[2025-08-28 09:24:09] Phone: 
+[2025-08-28 09:24:09] Address: 
+[2025-08-28 09:24:09] Payment Method: 
+[2025-08-28 09:24:09] Order Date: 2025-08-28
+[2025-08-28 09:24:09] Total Price: 0
+[2025-08-28 09:24:09] Email: 
+[2025-08-28 09:24:09] Order Code: D7A0
+[2025-08-28 09:24:09] Items: Array
+(
+)
+
+[2025-08-28 09:24:09] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:24:28] Received Order Details:
+[2025-08-28 09:24:28] Name: 
+[2025-08-28 09:24:28] Phone: 
+[2025-08-28 09:24:28] Address: 
+[2025-08-28 09:24:28] Payment Method: 
+[2025-08-28 09:24:28] Order Date: 2025-08-28
+[2025-08-28 09:24:28] Total Price: 0
+[2025-08-28 09:24:28] Email: 
+[2025-08-28 09:24:28] Order Code: B9F3
+[2025-08-28 09:24:28] Items: Array
+(
+)
+
+[2025-08-28 09:24:28] Missing order details: Name, Phone, Address, Payment Method
+[2025-08-28 09:25:16] Received Order Details:
+[2025-08-28 09:25:16] Name: 
+[2025-08-28 09:25:16] Phone: 
+[2025-08-28 09:25:16] Address: 
+[2025-08-28 09:25:16] Payment Method: 
+[2025-08-28 09:25:16] Order Date: 2025-08-28
+[2025-08-28 09:25:16] Total Price: 0
+[2025-08-28 09:25:16] Email: 
+[2025-08-28 09:25:16] Order Code: 3208
+[2025-08-28 09:25:16] Items: Array
+(
+)
+
+[2025-08-28 09:25:16] Missing order details: Name, Phone, Address, Payment Method

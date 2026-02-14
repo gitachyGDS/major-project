@@ -1,0 +1,100 @@
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Warning:  Undefined array key 14 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:15:12 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Warning:  Undefined array key 14 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:15:14 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Warning:  Undefined array key 14 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:15:15 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Warning:  Undefined array key 14 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:38:17 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Warning:  Undefined array key 14 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:38:20 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Warning:  Undefined array key 14 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:38:21 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Warning:  Undefined array key 14 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:38:28 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Warning:  Undefined array key 23 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:39:53 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Warning:  Undefined array key 27 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:40:01 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Warning:  Undefined array key 27 in D:\Xampp\htdocs\gita\cart.php on line 288
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 289
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 293
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in D:\Xampp\htdocs\gita\cart.php on line 295
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in D:\Xampp\htdocs\gita\cart.php on line 296
+[17-Jun-2025 18:40:03 Europe/Berlin] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in D:\Xampp\htdocs\gita\cart.php on line 296
